@@ -334,10 +334,8 @@ Chetan: (67 + 84)/2
      */
     String[] input = {"Akash 78", "Bharat 89", "Akash 90", "Akash 70", "Chetan 67", "Bharat 88", "Bharat 94", "Chetan 84"};
     Map<String, Double> collect = Arrays.stream(input)
-            .map(s -> s.split(" "))
-            .collect(Collectors.groupingBy(s -> s[0],
-                    Collectors.averagingDouble(
-                            s -> Double.parseDouble(s[1]))));
+            .map(s -> s.split(" ")).collect(Collectors.groupingBy(s -> s[0],
+                    Collectors.averagingDouble(s -> Double.parseDouble(s[1]))));
 
     /*
     Write a program Sum up the all the digits that are there in string until you reach single digit.

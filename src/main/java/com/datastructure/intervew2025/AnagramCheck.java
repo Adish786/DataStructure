@@ -18,9 +18,7 @@ public class AnagramCheck {
 
     // Helper method to sort string characters
     private static String sortString(String str) {
-        return str.chars()
-                .sorted()
-                .mapToObj(c -> String.valueOf((char) c))
+        return str.chars().sorted().mapToObj(c -> String.valueOf((char) c))
                 .collect(Collectors.joining());
     }
 }

@@ -20,11 +20,13 @@ All elements are distinct
 public class ContainsDuplicate {
 
     public static boolean containsDuplicate(int[] nums) {
-        Set<Integer> set = new HashSet<>();
-        for(final int i :nums){
-            if(!set.add(i)) return true;
+        Set<Integer> set = new HashSet<>(nums.length *2);
+        for(int i=0; i< nums.length; i++){
+            if(!set.add(nums[i])){
+                return true ;
+            }
         }
-        return false;
+        return false ;
     }
 
     /*

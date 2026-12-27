@@ -29,6 +29,17 @@ public class Fibonacci {
         }
         return fibRecursion(count - 1) + fibRecursion(count - 2);
     }
+    //TODO Third Ways
+    public static int fib(int n){
+        if(n<2) return n;
+        int a = 0, b =1;
+        for(int i = 2;i<=n;i++){
+            int c = a + b;
+            a=b;
+            b=c;
+        }
+        return b;
+    }
 
 
     public static void main(String[] args) {

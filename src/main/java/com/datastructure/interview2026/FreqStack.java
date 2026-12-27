@@ -17,17 +17,14 @@ class FreqStack {
         int f = freq.getOrDefault(x, 0) + 1;
         freq.put(x, f);
         maxFreq = Math.max(maxFreq, f);
-
         group.computeIfAbsent(f, z -> new Stack<>()).push(x);
     }
 
     public int pop() {
         Stack<Integer> stack = group.get(maxFreq);
         int x = stack.pop();
-
         if (stack.isEmpty()) maxFreq--;
         freq.put(x, freq.get(x) - 1);
-
         return x;
     }
 

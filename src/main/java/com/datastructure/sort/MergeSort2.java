@@ -5,7 +5,17 @@ import java.util.ArrayList;
 
 public class MergeSort2 {
     public static void main(String[] args) {
-
+        ArrayList<Integer> arr = new ArrayList<>();
+        arr.add(38);
+        arr.add(27);
+        arr.add(43);
+        arr.add(3);
+        arr.add(9);
+        arr.add(82);
+        arr.add(10);
+        System.out.println("Original array: " + arr);
+        mergeSort(arr);
+        System.out.println("Sorted array: " + arr);
     }
 
     public static ArrayList<Integer> mergeSort(ArrayList<Integer> arr) {
